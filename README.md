@@ -3,7 +3,7 @@
  [^2]:All photos seen in conjunction with my github are exclusively under my copyright and require expressed permission for use (Unless otherwise stated), including for AI. Email me for permission; I am normally happy to give it. (more art stuff here: https://github.com/NosMoki/Some-art
 
 
-Hi, this is my GitHub. Although I am a dev, most of my work is private. This is partly because I am not very public and I don't do a lot of coding outside of my work. Here I post just as much to my blog and photos that I edit with code editors. Join me and explore cyberspace with me and look at what is public, most of it is un-finished but you may find a use for it[^1].
+Hi, this is my GitHub. Most of my work is private and I dont often use github. This is partly because I am not very public and I don't do a lot of coding outside of my work. Here I post just as much to my blog and photos that I edit with code editors. Join me and explore cyberspace with me and look at what is public, most of it is un-finished but you may find a use for it[^1].
 
 [^1]: If you use any of my work, please credit me regardless of the license; it's the right kind of thing to do.
 
